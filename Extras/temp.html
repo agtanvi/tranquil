@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>template literal example</h2>
+<button onclick="runcode8()">Run Code</button>
+<p id="result8"></p>  
+<script>
+function runcode8() {
+    let name = "Alice";
+    let marks= 95;
+    let message  = `Hello ${name}! You scored ${marks} marks.`;
+    document.getElementById("result8").innerText = message;
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h2>Classes Example</h2>   
+      <button onclick="runCode10()">Run Code</button>  
+        <p id="result10"></p> 
+           <script>    
+            function runCode10() { 
+                class Student {        
+                         constructor(name, marks) {   
+                                    this.name = name;   
+                                            this.marks = marks;      
+                                           }        
+                                                   showResult() {         
+                                                      return this.name + " scored " + this.marks;       
+                                                      }    
+                                                       } 
+                                                        let student1 = new Student("Karan", 78);  
+                                                              document.getElementById("result10").innerText = student1.showResult();   
+                                                              }  
+                                                               </script> 
+</body>
+</html>
